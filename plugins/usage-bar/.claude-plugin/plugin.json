@@ -1,0 +1,5 @@
+{
+  "name": "usage-bar",
+  "description": "Shows the session and weekly /usage limits as a bar above the model on the status line; /usage-bar toggles it",
+  "author": { "name": "Justin" }
+}

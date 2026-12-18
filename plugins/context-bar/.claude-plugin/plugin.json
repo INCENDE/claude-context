@@ -1,0 +1,6 @@
+{
+  "name": "context-bar",
+  "description": "Feeds the /context breakdown to the status line, which draws it as one stacked bar colored by category; /context-bar toggles it",
+  "author": { "name": "Justin" },
+  "types": "./types/index.d.ts"
+}

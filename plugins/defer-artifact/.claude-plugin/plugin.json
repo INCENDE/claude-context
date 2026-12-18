@@ -1,0 +1,5 @@
+{
+  "name": "defer-artifact",
+  "description": "Moves the Artifact tool behind ToolSearch, so its long description loads only when a session asks for it",
+  "author": { "name": "Justin" }
+}

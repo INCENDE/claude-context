@@ -1,0 +1,32 @@
+{
+  "name": "claude-context",
+  "description": "Claude Code plugins that keep the context window lean and show what fills it",
+  "owner": { "name": "Justin" },
+  "plugins": [
+    {
+      "name": "defer-artifact",
+      "source": "./plugins/defer-artifact",
+      "description": "Moves the Artifact tool behind ToolSearch, so its long description loads only when a session asks for it"
+    },
+    {
+      "name": "defer-rare-tools",
+      "source": "./plugins/defer-rare-tools",
+      "description": "Moves ReportFindings, ShareOnboardingGuide, SendFeedback, Workflow and ScheduleWakeup behind ToolSearch, so their descriptions load only when a session asks for them"
+    },
+    {
+      "name": "compact-guard",
+      "source": "./plugins/compact-guard",
+      "description": "Holds off an auto-compaction while the current turn is in the middle of a big read, so a session compacts early in general but a turn that needs the room keeps it"
+    },
+    {
+      "name": "context-bar",
+      "source": "./plugins/context-bar",
+      "description": "Feeds the /context breakdown to the status line, which draws it as one stacked bar colored by category; /context-bar toggles it"
+    },
+    {
+      "name": "usage-bar",
+      "source": "./plugins/usage-bar",
+      "description": "Shows the session and weekly /usage limits as a bar above the model on the status line; /usage-bar toggles it"
+    }
+  ]
+}

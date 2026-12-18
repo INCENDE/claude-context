@@ -1,0 +1,5 @@
+{
+  "name": "defer-rare-tools",
+  "description": "Moves ReportFindings, ShareOnboardingGuide, SendFeedback, Workflow and ScheduleWakeup behind ToolSearch, so their descriptions load only when a session asks for them",
+  "author": { "name": "Justin" }
+}

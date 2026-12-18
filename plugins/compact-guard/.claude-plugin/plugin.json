@@ -1,0 +1,5 @@
+{
+  "name": "compact-guard",
+  "description": "Holds off an auto-compaction while the current turn is in the middle of a big read, so a session compacts early in general but a turn that needs the room keeps it",
+  "author": { "name": "Justin" }
+}
